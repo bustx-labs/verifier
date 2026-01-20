@@ -1,0 +1,10 @@
+# local files
+.*swp
+.DS_Store
+.idea/
+.vscode/
+dist/
+npm-debug.log*
+
+# dependencies
+node_modules/
